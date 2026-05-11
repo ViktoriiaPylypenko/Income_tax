@@ -1,0 +1,21 @@
+public class Car {
+
+    public void start() {
+        startElectricity();
+        startCommand();
+        startFuelSystem();
+        System.out.println("Автомобіль заведено");
+    }
+
+    private void startElectricity() {
+        System.out.println("Електрика увімкнена");
+    }
+
+    private void startCommand() {
+        System.out.println("Команда на запуск подана");
+    }
+
+    private void startFuelSystem() {
+        System.out.println("Паливна система запущена");
+    }
+}
